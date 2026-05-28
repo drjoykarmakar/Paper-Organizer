@@ -1,0 +1,7 @@
+Place your custom icon here (256x256 .ico for Windows, .icns for macOS).
+
+You can generate one at:
+- https://www.icoconverter.com/
+- Or use https://appicon.co/ for multiple formats
+
+Recommended: A simple book + AI icon in indigo color.
